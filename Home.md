@@ -13,6 +13,7 @@ Para añadir la receta, un usuario podrá añadir todas las recetas que desee.
 ### Postcondiciones
 - Si el usuario añade una receta con similitud < 90% se le notificará de que se ha añadido correctamente y se mostrará la información relacionada con la receta (Índice calórico, grasa, fibra...)
 - Si el usuario añade una receta con similitud > 90% se le notificará que la receta no se ha añadido. El proceso finalizará en este instante.
+- Se almacenará en una base de datos
 
 
 

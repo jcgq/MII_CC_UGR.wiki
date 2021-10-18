@@ -8,7 +8,6 @@ Para añadir la receta, un usuario podrá añadir todas las recetas que desee.
 - No podrá añadir las misma receta varias veces.
 - Podrá añadir una receta similar a otra siempre que no tenga un porcentaje de similitud del 90%.
 - Deberá añadir las cantidades de los alimentos en gramos o kilogramos, en otro caso la receta se le rechazará.
-- Deberá añadir los alimentos en singular.
 - Añadirá el tiempo de elaboración en minutos
 - Añadirá una lista de ingredientes en el siguiente formato: "Nombre cantidad unidad". El nombre será un alimento libre, la cantidad un número entero y la unidad tendrá que estar en el siguiente rango {gramos, dientes, cucharada o cucharadita y ralladura). Si el producto no se encuentra en el archivo JSON, se lanzará una petición a la API.
 - Si no encuentra el producto, se cancelará la receta.

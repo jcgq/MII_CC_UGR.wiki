@@ -24,7 +24,7 @@ Para añadir la receta, un usuario podrá añadir todas las recetas que desee.
 ## Usuario Búsqueda
 El usuario, tiene una receta muy calórica y necesita para la dieta obtener una similar pero menos calórica, por eso utiliza mi sistema. A través de unos items, se le proporcionarán recetas que sean similares.
 
-## Requisitos
+### Requisitos
 - Tienen que existir recetas, sino se le lanzará un mensaje indicándole de que no se han encontrado recetas.
 - Cuando indique el nivel de calorías, debe especificar entre bajo, medio, alto o muy elevado.
 
